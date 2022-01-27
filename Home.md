@@ -9,6 +9,7 @@ Questions❓ Need help❓
 
 You're welcome to raise issues, or drop us a note at:
 <ul>
-<ul>
-<ul>
+<li><a href="mailto:vikrant.deshpande09876@gmail.com" target="_blank">Vikrant Deshpande</a></li>
+<li><a href="mailto:shmoha@iu.edu" target="_blank">Shubham Mohapatra</a></li>
+<li><a href="mailto:rsjadhav@iu.edu" target="_blank">Rutuja Jadhav</a></li>
 <ul>
