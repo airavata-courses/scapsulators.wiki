@@ -2,7 +2,9 @@ Hello, and welcome to our humble abode fellow weather enthusiast.
 
 ## Motivation
 Are you a **meteorologist, marine biologist, geologist** or any research scientist looking to understand how weather phenomena in a region, affect your research? Well look no further!
+
 View and analyze any anomalies in weather parameters through our application's weather report GIF image.
+
 Identifying weather anomalies at a specific point in time at a specific location, could lead to ground-breaking discoveries for reasoning oceanic-current disruptions, marine-life depletion, geological structure formations, etc. The possibilities are endless!
 
 
