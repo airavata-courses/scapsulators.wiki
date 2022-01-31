@@ -120,7 +120,7 @@ $ node examples/content-negotiation
 
 ## Tests
 
-  To run the test suite, first install the dependencies, then run `npm test`:
+  To run the test suite, first install the dependencies, then run `npm run test`:
 
 ```bash
 $ npm install
