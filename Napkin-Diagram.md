@@ -1,1 +1,0 @@
-Basic use case of a user exploring this application.
