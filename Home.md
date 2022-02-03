@@ -1,6 +1,6 @@
 The Scapsulators welcome you to our open-source, weather anomaly visualizer.
 
-This documentation is the main source of documentation for developers and analysts working with the Scapsulators project.
+This page is the main source of documentation for developers and analysts working with this project.
 If this is your first time reading our repository, we recommend starting with the [Motivation](https://github.com/airavata-courses/scapsulators/wiki/Weather-enthusiasts-assemble) behind creating this project.
 
 🚧 The architecture and documentation can now be found at the Scapsulators [Architecture and Documentation](https://github.com/airavata-courses/scapsulators/wiki/Architecture-and-Documentation) page.
