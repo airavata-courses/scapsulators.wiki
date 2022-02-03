@@ -2,7 +2,7 @@
 
 This distributed fault-tolerant system has 8 microservices, and the responsive-UI is intended for desktop browsers, and mobile browsers.
 
-![Project-1 Design](https://github.com/airavata-courses/scapsulators/blob/development-reportweather/Documentation/Microservices-Overview/Project-1.png)
+![Project-1 Design](https://github.com/airavata-courses/scapsulators/blob/development-radarstations-feature/Documentation/Microservices-Overview/Project-1.png)
 
 ## Frontend UI:
 
