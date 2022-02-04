@@ -8,48 +8,21 @@ React is a JavaScript library for building user interfaces.
 
 [Learn how to use React in your project](https://reactjs.org/docs/getting-started.html).
 
-## Installation
+## Functionality/Motivation
 
-React has been designed for gradual adoption from the start, and **you can use as little or as much React as you need**:
+<ul>
+  <li>This is the viewing surface of the applications, a very user-friendly and easy on the eyes application for the users.</li>
+  <li> This is also been dockerized and can be run by the basic start script. The interface has been designed to be as intuitive as possible. </li>
+</ul>
 
-* Use [Online Playgrounds](https://reactjs.org/docs/getting-started.html#online-playgrounds) to get a taste of React.
-* [Add React to a Website](https://reactjs.org/docs/add-react-to-a-website.html) as a `<script>` tag in one minute.
-* [Create a New React App](https://reactjs.org/docs/create-a-new-react-app.html) if you're looking for a powerful JavaScript toolchain.
+## Working
 
-You can use React as a `<script>` tag from a [CDN](https://reactjs.org/docs/cdn-links.html), or as a `react` package on [npm](https://www.npmjs.com/package/react).
-
-## Documentation
-
-You can find the React documentation [on the website](https://reactjs.org/).  
-
-Check out the [Getting Started](https://reactjs.org/docs/getting-started.html) page for a quick overview.
-
-The documentation is divided into several sections:
-
-* [Tutorial](https://reactjs.org/tutorial/tutorial.html)
-* [Main Concepts](https://reactjs.org/docs/hello-world.html)
-* [Advanced Guides](https://reactjs.org/docs/jsx-in-depth.html)
-* [API Reference](https://reactjs.org/docs/react-api.html)
-* [Where to Get Support](https://reactjs.org/community/support.html)
-* [Contributing Guide](https://reactjs.org/docs/how-to-contribute.html)
-
-You can improve it by sending pull requests to [this repository](https://github.com/reactjs/reactjs.org).
-
-## Examples
-
-We have several examples [on the website](https://reactjs.org/). Here is the first one to get you started:
-
-```jsx
-function HelloMessage({ name }) {
-  return <div>Hello {name}</div>;
-}
-
-ReactDOM.render(
-  <HelloMessage name="Taylor" />,
-  document.getElementById('container')
-);
-```
-
-This example will render "Hello Taylor" into a container on the page.
-
-You'll notice that we used an HTML-like syntax; [we call it JSX](https://reactjs.org/docs/introducing-jsx.html). JSX is not required to use React, but it makes code more readable and writing it feels like writing HTML. If you're using React as a `<script>` tag, read [this section](https://reactjs.org/docs/add-react-to-a-website.html#optional-try-react-with-jsx) on integrating JSX; otherwise, the [recommended JavaScript toolchains](https://reactjs.org/docs/create-a-new-react-app.html) handle it automatically.
+<ul>
+<li>The frontend is a reactjs application which uses axios to make API calls for all the services</li>
+<li>The UI is divided into 1) Login Landing Page, 2) Sign-Up/ Reset password page, 3) Home Page</li>
+  <br> </br>
+  <li> The login page is straight forward it calls onto the authentication microservice via the API gateway </li>
+  <li> The sign-up page registers new users and authenticates them </li>
+  <br> </br>
+  <li> The homepage has brief description on the various services and has 2 types of querry outlets, one via the Audit table, a user can simply click on a particular history row and generate a Gif image </li>
+   <li> The second mode of querrying is via specific field drop-box and generate the required querry</li>
