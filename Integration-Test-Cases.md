@@ -1,0 +1,1 @@
+<img src="https://github.com/airavata-courses/scapsulators/blob/development-authentication-feature/Documentation/Team-members/Rutuja.jpg" alt="Team member's Image" width="130" ALIGN ="left" style="border-radius:50%;"/><br>
