@@ -1,1 +1,3 @@
-<img src="https://github.com/airavata-courses/scapsulators/blob/development-authentication-feature/Documentation/Team-members/Rutuja.jpg" alt="Team member's Image" width="130" ALIGN ="left" style="border-radius:50%;"/><br>
+### INTEGRATION TEST CASES FOR WEATHERPEDIA: 
+
+<img src="https://github.com/airavata-courses/scapsulators/blob/main/Documentation/Microservices-Overview/Integration%20test%20cases.png" />
