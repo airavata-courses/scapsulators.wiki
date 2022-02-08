@@ -20,3 +20,12 @@ Currently, we support querying a specific radar-station's observations at a spec
 ```
 "scatterers" are what causes the transmitted signal to be returned to the Radar (eg: aerosols, hydrometeors and refractive index irregularities)
 ```
+
+
+## Example requests:
+
+<ul>
+<li><b>Region</b> : SAN_FRANCISCO</li>
+<li><b>Sub-region</b> : Santa</li>
+<li><b>Timestamp</b> : Feb 1, 2021</li>
+</ul>
