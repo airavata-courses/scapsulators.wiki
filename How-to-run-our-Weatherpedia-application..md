@@ -3,10 +3,13 @@
 
 # Steps :                                                                                                                                  
 ## Step 1:
-git clone https://github.com/airavata-courses/scapsulators.git
+git clone --single-branch --branch main https://github.com/airavata-courses/scapsulators.git
 
 ## Step 2:
+cd scapsulators
+
+## Step 3:
 sh start-Weatherpedia.sh or double click on start-Weatherpedia.sh to start the containers for Weatherpedia application.
 
-## Step 3: 
+## Step 4: 
 Once all the containers start, hit http://localhost:1000 in any browser and our home page will appear.
