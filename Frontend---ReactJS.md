@@ -24,5 +24,5 @@ React is a JavaScript library for building user interfaces.
   <li> The login page is straight forward it calls onto the authentication microservice via the API gateway </li>
   <li> The sign-up page registers new users and authenticates them </li>
   <br> </br>
-  <li> The homepage has brief description on the various services and has 2 types of querry outlets, one via the Audit table, a user can simply click on a particular history row and generate a Gif image </li>
-   <li> The second mode of querrying is via specific field drop-box and generate the required querry</li>
+  <li> The homepage has brief description on the various services and has 2 types of query outlets, one via the Audit table, a user can simply click on a particular history row and generate a Gif image </li>
+   <li> The second mode of querying is via specific field drop-box and generate the required query</li>
