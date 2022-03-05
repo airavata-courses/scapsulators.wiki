@@ -6,10 +6,10 @@
 * Regular load of 120,000 requests is handled well.
 * Load balancing ensures great throughput and each pod is being utilized optimally.
 * Minimal error rate observed of 0.02% and this time for the `Authentication` microservice requests.
-* Overall, average-throughput is approximately 20 requests/second.
+* Overall, average-throughput drops down from an initial 70 req/sec to approximately 18 req/sec.
 
 ### Acceptable throughput and low error rate 👍 
-![Capture](https://user-images.githubusercontent.com/32123572/156895888-8af6650a-b540-4e95-8e7c-2147190a4bd5.PNG)
+![Capture](https://user-images.githubusercontent.com/32123572/156900209-9e383259-5cd8-4ddd-b46c-54d74e866c8d.PNG)
 
 
 
