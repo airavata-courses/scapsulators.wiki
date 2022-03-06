@@ -47,3 +47,6 @@
 ![image](https://user-images.githubusercontent.com/32123572/156895810-76fe285d-915c-41b6-8c95-e06248cfba1d.png)
 
 > Note how the RAM usage for the `weather-reporter` (computation heavy microservice) is equally split over 3 replicas.
+
+
+> Next up: Testing with 5 replicas ([Link](https://github.com/airavata-courses/scapsulators/wiki/Load-Testing-using-5-replicas))
