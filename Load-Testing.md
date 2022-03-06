@@ -6,4 +6,12 @@ This is to ensure the application's long-term availability, under peak user traf
 ## Parameters for performance testing:
 
 * Response time vs. Amount of traffic
-* Response Time vs. Incremental Capacity Analysis
+* Incremental Capacity Analysis by measuring Response Time
+
+## Scenarios covered using JMeter:
+
+* Load Testing using 1 replica- [Link](https://github.com/airavata-courses/scapsulators/wiki/Load-Testing-using-1-replica)
+
+* Load Testing using 3 replica- [Link](https://github.com/airavata-courses/scapsulators/wiki/Load-Testing-using-3-replica)
+
+* Load Testing using 5 replica- [Link](https://github.com/airavata-courses/scapsulators/wiki/Load-Testing-using-5-replica)
