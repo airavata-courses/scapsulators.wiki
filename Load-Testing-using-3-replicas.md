@@ -2,7 +2,7 @@
 > Baseline 3 worker nodes of 16GB each assigned on `Jetstream`
 > 3 replica-pods spawned for each microservice using `kubeadm`.
 
-## I. Let's try first with 10,000 requests per microservice
+## I. Let's try first with 10,000 requests per microservice:
 * Regular load of 60,000 requests is handled well.
 * Load balancing ensures great throughput and each pod is being utilized optimally.
 * Minimal error rate observed of 0.02% and that too just for the `Registration` microservice requests that are Database-heavy operations.
@@ -19,7 +19,7 @@
 
 
 
-## II. Next, let's test at a higher load of 20,000 users at a time.
+## II. Next, let's test at a higher load of 20,000 requests at a time:
 * Regular load of 120,000 requests is handled well.
 * Load balancing ensures great throughput and each pod is being utilized optimally.
 * Minimal error rate observed of 0.02% and that too just for the `Registration` microservice requests that are Database-heavy operations.
@@ -30,8 +30,6 @@
 
 ### All Response-times per microservice over time
 ![Overall-response-times-3-120000-requests](https://github.com/airavata-courses/scapsulators/blob/development-kubernetes-feature/JMeter-Testing/Load-Testing/120000-requests/Overall-response-times-3-120000-requests.png)
-
-
 
 ### Above-par throughput and low error rate 💯 
 ![Capture](https://user-images.githubusercontent.com/32123572/156898811-d888001e-5e2b-4fc5-a116-6ded1aa94be7.PNG)
