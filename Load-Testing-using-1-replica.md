@@ -8,6 +8,14 @@
 * No error rate observed of 0%.
 * Overall, average-throughput is approximately 15 req/sec.
 
+### Aggregate highlights for Response-time per microservice:
+![Agg-response-times-1-25000-requests](https://github.com/airavata-courses/scapsulators/blob/development-kubernetes-feature/JMeter-Testing/Load-Testing/25000-requests/Agg-response-times-1-25000-requests.png)
+
+
+### All Response-times per microservice over time
+![Overall-response-times-1-25000-requests](https://github.com/airavata-courses/scapsulators/blob/development-kubernetes-feature/JMeter-Testing/Load-Testing/25000-requests/Overall-response-times-1-25000-requests.png)
+
+
 ### Acceptable throughput and low error rate 👍 
 ![Capture](https://user-images.githubusercontent.com/32123572/156902485-2ad40be4-e40c-46a5-83bc-423783a46ccf.PNG)
 
