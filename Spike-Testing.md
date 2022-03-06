@@ -9,3 +9,33 @@ Some implementation logic needs to change to better manage the requests, such as
 
 ## Test Plan used for spike-testing:
 ![Testing-plan](https://user-images.githubusercontent.com/32123572/156897949-a7f741d0-5e9b-4945-aace-2d71c8c921d0.PNG)
+
+
+# 1 set of replicas for each microservice:
+
+### Key Takeaways:
+
+![Aggregate-response-time-1](https://github.com/airavata-courses/scapsulators/blob/development-kubernetes-feature/JMeter-Testing/Spike-Testing/Agg-response-times-1.png)
+
+![Overall-response-times-1](https://github.com/airavata-courses/scapsulators/blob/development-kubernetes-feature/JMeter-Testing/Spike-Testing/Overall-response-times-1.png)
+
+
+
+# 3 set of replicas for each microservice (Load balancing enabled):
+
+### Key Takeaways:
+
+![Aggregate-response-time-3](https://github.com/airavata-courses/scapsulators/blob/development-kubernetes-feature/JMeter-Testing/Spike-Testing/Agg-response-times-3.png)
+
+![Overall-response-times-3](https://github.com/airavata-courses/scapsulators/blob/development-kubernetes-feature/JMeter-Testing/Spike-Testing/Overall-response-times-3.png)
+
+
+# 5 set of replicas for each microservice (Load balancing enabled):
+
+### Key Takeaways:
+
+![Aggregate-response-time-5](https://github.com/airavata-courses/scapsulators/blob/development-kubernetes-feature/JMeter-Testing/Spike-Testing/Agg-response-times-5.png)
+
+![Overall-response-times-5](https://github.com/airavata-courses/scapsulators/blob/development-kubernetes-feature/JMeter-Testing/Spike-Testing/Overall-response-times-5.png)
+
+
