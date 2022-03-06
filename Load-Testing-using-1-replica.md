@@ -25,3 +25,5 @@
 * The system handles 24,000 requests comfortably, when we have 1 replica set up for each microservice.
 * The requests aren't handled at the same time, rather there's some kind of sequential processing behavior.
 * One potential improvement for throughput could be to exploit async-await functionality for concurrent requests at the `Gateway`.
+
+> Next up: Testing with 3 replicas ([Link](https://github.com/airavata-courses/scapsulators/wiki/Load-Testing-using-1-replica))
