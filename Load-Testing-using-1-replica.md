@@ -1,6 +1,6 @@
 # Specifications:
-> Baseline 3 worker nodes of 16GB each assigned on `Jetstream`
-> 1 replica-pod spawned for each microservice using `kubeadm`.
+* Baseline 3 worker nodes of 16GB each assigned on `Jetstream`
+* 1 replica-pod spawned for each microservice using `kubeadm`.
 
 ## I. Using 4,000 requests per microservice
 * Regular load of 24,000 requests is handled well.
