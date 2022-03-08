@@ -2,8 +2,8 @@
 * Baseline 3 worker nodes of 16GB each assigned on `Jetstream`
 * 5 replica-pods spawned for each microservice using `kubeadm`.
 
-## I. Using 20,000 requests per microservice
-* Regular load of 120,000 requests is handled well.
+## I. Using 6000 requests per microservice
+* Regular sustained load of 6000 requests is handled well for a period of 30 minutes.
 * Load balancing ensures great throughput and each pod is being utilized optimally.
 * Minimal error rate observed of 0.02% and this time for the `Authentication` microservice requests.
 * Overall, average-throughput drops down from an initial 70 req/sec to approximately 18 req/sec.
@@ -21,7 +21,7 @@
 
 
 ## Key-takeaways
-* The system handles 120,000 requests comfortably, when we have 5 replicas set up for each microservice.
+* The system handles 6000 requests comfortably, when we have 5 replicas set up for each microservice.
 * The requests aren't handled at the same time, rather there's some kind of sequential processing behavior.
 * One potential improvement for throughput could be to exploit async-await functionality for concurrent requests at the `Gateway`.
 * Slow throughput could be either due to the `kubeadm` load-balancer not routing requests efficiently, or the gateway causing a bottleneck.
