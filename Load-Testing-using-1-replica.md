@@ -26,4 +26,20 @@
 * The requests aren't handled at the same time, rather there's some kind of sequential processing behavior.
 * One potential improvement for throughput could be to exploit async-await functionality for concurrent requests at the `Gateway`.
 
+## II. Spike testing : 
+*  Our system can handle a maximum of 1900 requests in a span of 60 secs with an acceptable error rate of 0.04% and a throughput of 15.87 requests/sec.
+
+### Aggregate highlights for Response-time per microservice:
+![Agg-response-times-1-25000-requests](https://github.com/airavata-courses/scapsulators/blob/development-kubernetes-feature/JMeter-Testing/Spike-Testing/Agg-response-times-1.png)
+
+
+### All Response-times per microservice over time
+![Overall-response-times-1-25000-requests](https://github.com/airavata-courses/scapsulators/blob/development-kubernetes-feature/JMeter-Testing/Spike-Testing/Overall-response-times-1.png)
+
+### Key - takeaways : 
+* Our system can handle a maximum of 1900 requests in a span of 60 secs with an acceptable error rate of 0.04% and a throughput of 15.87 requests/sec.
+* We observed that our system was able to handle a load of 1900 requests/minute for a span 60 secs with 0.04% error rate. When we increased the load, we were getting a significant error rate. 
+* From the graphs, we can infer that our python API and registration API are taking maximum time to execute requests. For python API, we have used in-built libraries to implement our logic that is causing significant delays in processing requests. The registration API involved writing a chinook of user information to the database which is time consuming. Also, the synchronous behavior of REST API’s implemented for inter microservice communication is causing delays in our system and limiting the capacity of our system.
+
+
 > Next up: Testing with 3 replicas ([Link](https://github.com/airavata-courses/scapsulators/wiki/Load-Testing-using-3-replicas))
