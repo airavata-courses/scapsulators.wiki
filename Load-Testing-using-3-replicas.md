@@ -48,5 +48,18 @@
 
 > Note how the RAM usage for the `weather-reporter` (computation heavy microservice) is equally split over 3 replicas.
 
+## II. Spike Testing : 
+* Our system can handle a maximum of 4300 requests in a span of 60 secs with an acceptable error rate of 0.01% and a throughput of 48.6 requests/sec.
+
+### Aggregate highlights for Response-time per microservice:
+![Agg-response-times-3-60000-requests](https://github.com/airavata-courses/scapsulators/blob/development-kubernetes-feature/JMeter-Testing/Spike-Testing/Agg-response-times-3.png)
+
+### All Response-times per microservice over time
+![Overall-response-times-3-60000-requests](https://github.com/airavata-courses/scapsulators/blob/development-kubernetes-feature/JMeter-Testing/Spike-Testing/Overall-response-times-3.png)
+
+## Key-takeaways
+* We observed that our system was able to handle a load of 4300 requests/minute for a span of 60 secs with 0.01% error rate. 
+* When we increased the load, we were getting a significant error rate. 
+* From the graphs, we can infer that our python API and registration API are taking maximum time to execute requests. For python API, we have used in-built libraries to implement our logic that is causing significant delays in processing requests. The registration API involved writing a chinook of user information to the database which is time consuming. Also, the synchronous behavior of REST API’s implemented for inter microservice communication is causing delays in our system and limiting the capacity of our system.
 
 > Next up: Testing with 5 replicas ([Link](https://github.com/airavata-courses/scapsulators/wiki/Load-Testing-using-5-replicas))
