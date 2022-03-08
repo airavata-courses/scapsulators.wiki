@@ -30,4 +30,20 @@
 ## Load balancing in action 😃 
 ![image](https://user-images.githubusercontent.com/32123572/156899376-91c041da-8164-4f32-9834-90f695d078db.png)
 
+## II. Spike Testing : 
+* Our system can handle a maximum consistent load of 6000 requests/minute for 30 minutes with 0.01% error rate and a throughput of 17.9 requests/sec.
+
+### Aggregate highlights for Response-time per microservice:
+![Agg-response-times-5-120000-requests](https://github.com/airavata-courses/scapsulators/blob/development-kubernetes-feature/JMeter-Testing/Load-Testing/120000-requests/Agg-response-times-5-120000-requests.png)
+
+### All Response-times per microservice over time:
+![Overall-response-times-5-120000-requests](https://github.com/airavata-courses/scapsulators/blob/development-kubernetes-feature/JMeter-Testing/Spike-Testing/Overall-response-times-5.png)
+
+## Key-takeaways
+* We observed that our system was able to handle a load of 8600 requests/minute for a span of 60 secs with 0.012% error rate. When we increased the load, we were getting a significant error rate. 
+* From the graphs, we can infer that our python API and registration API are taking maximum time to execute requests. For python API, we have used in-built libraries to implement our logic that is causing significant delays in processing requests. The registration API involves writing a chunk of user information to the database which is time consuming. Also, the synchronous behavior of REST API’s implemented for inter microservice communication is causing delays in our system and limiting the capacity of our system.
+* We are observing a low throughput value for 5 replica set as opposed to a 3 replica set. After inspection, we found out that as we are using only 3 worker nodes to test, each of 16 GB, all our microservices can use a maximum of 48 GB to serve the requests. As we have allocated 4 GB for one python microservice to enhance the performance and decrease the response time of this python microservice, the other microservices are scrambling for more memory and hence we are getting a low throughput value.
+
+
+
 > Note how the RAM usage for the `weather-reporter` (computation heavy microservice) is equally split over 5 replicas.
