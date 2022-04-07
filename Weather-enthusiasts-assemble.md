@@ -31,6 +31,9 @@ Currently, we support querying a specific radar-station's observations at a spec
 <li><b>Timestamp</b> : Feb 1, 2021</li>
 </ul>
 
+![NEXRAD Visualization](https://user-images.githubusercontent.com/32123572/162117959-9b3cebc5-67e1-4ab5-a38d-6cfec2797f9e.gif)
+
+
 
 # Modern-Era Retrospective analysis for Research and Applications (MERRA) data:
 Used to drive analyses of the land surface (MERRA-Land) and atmospheric aerosols (MERRAero).
@@ -47,3 +50,7 @@ Both these features combined could help researchers (`climatologists, astrophysi
 <li><b>Feature</b> : ALBEDO</li>
 <li><b>Timestamp</b> : March 31, 2020</li>
 </ul>
+
+
+
+![MERRA Visualization](https://user-images.githubusercontent.com/32123572/162117941-be6dd7c9-f1cc-4efa-90cd-80c7ab2c0130.gif)
