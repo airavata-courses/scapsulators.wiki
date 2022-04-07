@@ -1,4 +1,4 @@
-# CI/CD Technique used for Weatherpedia:
+# CI/CD Pipeline used for Weatherpedia:
 We have used Circle CI for all of our microservices.
 
 # What is continuous integration?
