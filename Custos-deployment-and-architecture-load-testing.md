@@ -1,6 +1,6 @@
 # [Custos](https://cwiki.apache.org/confluence/display/CUSTOS/Home): A Distributed Systems Case Study
 
-1. We've deployed the Custos architecture on jetstream at [link](js-168-203.jetstream-cloud.org).
+1. We've deployed the Custos architecture on jetstream at `js-168-203.jetstream-cloud.org`.
 
 2. We created a wrapper Flask application based on the Custos [Python SDK](https://cwiki.apache.org/confluence/display/CUSTOS/PEARC21%3ACustos+SDK+Hands-On+Exercises).
 
