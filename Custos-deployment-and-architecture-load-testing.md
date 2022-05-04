@@ -74,7 +74,7 @@ Our system can handle a maximum consistent load of 1500 requests/minute for 30 m
 
 Analysis : We observed that the custos system was able to handle a load of 1500 and the service - Allocate-users-to-groups is taking maximum time to execute requests. 
 
-Plots :
+### Plots :
 ### a. AGGREGATE SERVICE RESPONSE TIMES
 
 <img width="1442" alt="AggResponseTimesCustos" src="https://user-images.githubusercontent.com/32123572/166749540-44309551-94d9-484e-89e8-2a268110c5e9.png">
