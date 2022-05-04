@@ -52,9 +52,16 @@ Top 5 services that consume a lot of memory that could possibly hamper the syste
 4) user-profile-core-service (Memory used - 395 Mi bytes)
 
 ## 1. SPIKE TESTING PLAN
+### What is Spike Testing : 
+Spike testing is a type of performance testing in which an application receives a sudden and extreme increase or decrease in load. The goal of spike testing is to determine the behavior of a software application when it receives extreme variations in traffic.
 
 ![SpikeTestPlan](https://user-images.githubusercontent.com/32123572/166574788-29de96f4-bc99-4059-a329-6dce3da41787.PNG)
 
+### Results : 
+The custos system can handle a maximum load of 1100 requests/minute for a span 60 secs with 0.01% error rate and a throughput of 3.7 requests/sec.
+
+### Analysis : 
+We observed that the custos system was able to handle maximum load of 1100 requests/minute for a span 60 secs with 0.01% error rate and a throughput of 3.7 requests/sec. When we increased the load, we were getting a significant error rate. 
 
 ### a. AGGREGATE SERVICE RESPONSE TIMES
 
