@@ -18,6 +18,21 @@
 
 
 # Operational Testing Strategy:
+## Load Test Plan
+● Hardware Setup :
+The hardware setup for the custos architecture is as follows : 
+-> Platform - Jetstream 1
+-> 3 Nodes each of m1.medium. Each VM has 6 cores and 16GB RAM and 60 GB SSD.
+-> Setup - 1 master and 2 workers
+
+● Tool to be used for Load Testing :  Jmeter
+
+● Container Orchestration System to be used: Kubernates
+
+● Memory and CPU cores Usage: 
+
+
+
 
 ## 1. SPIKE TESTING PLAN
 
