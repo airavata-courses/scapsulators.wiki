@@ -21,9 +21,10 @@
 ## Load Test Plan
 ● Hardware Setup :
 The hardware setup for the custos architecture is as follows : 
-\n-> Platform - Jetstream 1
-\n-> 3 Nodes each of m1.medium. Each VM has 6 cores and 16GB RAM and 60 GB SSD.
-\n-> Setup - 1 master and 2 workers
+
+-> Platform - Jetstream 1                                                                                                                                  
+-> 3 Nodes each of m1.medium. Each VM has 6 cores and 16GB RAM and 60 GB SSD.                                                                              
+-> Setup - 1 master and 2 workers
 
 ● Tool to be used for Load Testing :  Jmeter
 
