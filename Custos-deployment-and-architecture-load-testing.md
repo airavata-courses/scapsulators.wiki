@@ -37,6 +37,19 @@ The hardware setup for the custos architecture is as follows :
 
 <img width="1033" alt="AggResponseTimesCustos" src="https://github.com/airavata-courses/scapsulators/blob/project4-release/Documentation/UI-Napkin-Diagrams/Usage%20Custos%203.jpeg">
 
+Top 5 services that consume a lot of CPU that could possibly hamper the system's performance : 
+1) custos-configuration-service (CPU cores used - 61m)
+2) keycloak-operator (CPU cores used - 31m)
+3) iam-admin-core-service (CPU cores used - 28m)
+4) consul (CPU cores used - 25m)
+4) consul (CPU cores used - 23m)
+
+Top 5 services that consume a lot of memory that could possibly hamper the system's performance : 
+1) mysql (Memory used - 697 Mi bytes)
+2) keycloak  (Memory used - 526 Mi bytes)
+3) identity-core-service (Memory used - 417 Mi bytes)
+4) iam-admin-core-service  (Memory used - 412 Mi bytes)
+4) user-profile-core-service (Memory used - 395 Mi bytes)
 
 ## 1. SPIKE TESTING PLAN
 
