@@ -68,6 +68,10 @@ Top 5 services that consume a lot of memory that could possibly hamper the syste
 
 
 ## 2. ENDURANCE TESTING PLAN:
+### What is Endurance Testing : 
+Endurance test (soak testing or longevity testing or capacity testing) is a type of non-functional testing which is done to check if the software system can sustain under a huge expected load continued over a long period of time.
+
+<img width="1442" alt="AggResponseTimesCustos" src="https://github.com/airavata-courses/scapsulators/blob/project4-release/Documentation/UI-Napkin-Diagrams/EnduranceTestingImage.PNG">
 
 ### Results : 
 Our system can handle a maximum consistent load of 1500 requests/minute for 30 minutes with 0% error rate and a throughput of 2.4 requests/sec.
