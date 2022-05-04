@@ -61,7 +61,7 @@ Spike testing is a type of performance testing in which an application receives 
 The custos system can handle a maximum load of 1100 requests/minute for a span 60 secs with 0.01% error rate and a throughput of 3.7 requests/sec.
 
 ### Analysis : 
-We observed that the custos system was able to handle maximum load of 1100 requests/minute for a span 60 secs with 0.01% error rate and a throughput of 3.7 requests/sec. When we increased the load, we were getting a significant error rate. 
+We observed that the custos system was able to handle maximum load of 1100 requests/minute for a span 60 secs with 0.01% error rate and a throughput of 3.7 requests/sec. When we increased the load, we were getting a significant error rate. From the graphs we can see that the services Registers-users and create-groups are taking longer response times. 
 
 ### a. AGGREGATE SERVICE RESPONSE TIMES
 
@@ -81,7 +81,7 @@ Endurance test (soak testing or longevity testing or capacity testing) is a type
 <img width="1442" alt="AggResponseTimesCustos" src="https://github.com/airavata-courses/scapsulators/blob/project4-release/Documentation/UI-Napkin-Diagrams/EnduranceTestingImage.PNG">
 
 ### Results : 
-Our system can handle a maximum consistent load of 1500 requests/minute for 30 minutes with 0% error rate and a throughput of 2.4 requests/sec.
+The custos system can handle a maximum consistent load of 1500 requests/minute for 30 minutes with 0% error rate and a throughput of 2.4 requests/sec.
 
 ### Analysis : 
 We observed that the custos system was able to handle a load of 1500 and the service - Allocate-users-to-groups along with Allocate-child-group-to-parent- group is taking maximum time to execute requests. 
