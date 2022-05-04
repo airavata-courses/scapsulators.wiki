@@ -24,11 +24,24 @@
 ![SpikeTestPlan](https://user-images.githubusercontent.com/32123572/166574788-29de96f4-bc99-4059-a329-6dce3da41787.PNG)
 
 
-## 2. AGGREGATE SERVICE RESPONSE TIMES
+### a. AGGREGATE SERVICE RESPONSE TIMES
 
 <img width="1033" alt="AggResponseTimesCustos" src="https://user-images.githubusercontent.com/32123572/166574818-160ab1c5-3663-4c70-89a0-afe76c5c5c8d.png">
 
 
-## 3. LATENCY OVER TIME
+### b. LATENCY OVER TIME
 
 <img width="800" alt="SpikeTestResponseTimesCustos" src="https://user-images.githubusercontent.com/32123572/166574909-dc7851e5-00c6-4da9-a80e-e3cec94653a8.png">
+
+
+
+## 2. LOAD TESTING PLAN:
+
+### a. AGGREGATE SERVICE RESPONSE TIMES
+
+<img width="1442" alt="AggResponseTimesCustos" src="https://user-images.githubusercontent.com/32123572/166749540-44309551-94d9-484e-89e8-2a268110c5e9.png">
+
+
+### b. LATENCY OVER TIME
+
+<img width="800" alt="LoadTestResponseTimesCustos" src="https://user-images.githubusercontent.com/32123572/166749543-32842b55-c9bc-4f6e-8011-9299acf512e5.png">
