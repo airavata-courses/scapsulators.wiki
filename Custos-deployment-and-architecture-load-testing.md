@@ -31,7 +31,11 @@ The hardware setup for the custos architecture is as follows :
 
 ● Memory and CPU cores Usage: 
 
+<img width="1033" alt="AggResponseTimesCustos" src="https://github.com/airavata-courses/scapsulators/blob/project4-release/Documentation/UI-Napkin-Diagrams/Usage%20Custos%201.jpeg">
 
+<img width="1033" alt="AggResponseTimesCustos" src="https://github.com/airavata-courses/scapsulators/blob/project4-release/Documentation/UI-Napkin-Diagrams/Usage%20Custos%202.jpeg">
+
+<img width="1033" alt="AggResponseTimesCustos" src="https://github.com/airavata-courses/scapsulators/blob/project4-release/Documentation/UI-Napkin-Diagrams/Usage%20Custos%203.jpeg">
 
 
 ## 1. SPIKE TESTING PLAN
