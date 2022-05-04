@@ -72,12 +72,8 @@ Top 5 services that consume a lot of memory that could possibly hamper the syste
 ### Results : 
 Our system can handle a maximum consistent load of 1500 requests/minute for 30 minutes with 0% error rate and a throughput of 2.4 requests/sec.
 
-Analysis : We observed that our system was able to handle a load of 1500 requests/minute for 30 minutes with 0% error rate. When we increased the load, we were getting a significant error rate. From the graphs, we can infer that
-our python microservice is taking maximum time to execute requests because we
-have used in-built libraries to implement our logic that is causing significant
-delays in processing requests. Also, the synchronous behavior of REST API’s
-implemented for inter microservice communication is causing delays in our
-system and limiting the capacity of our system.
+Analysis : We observed that the custos system was able to handle a load of 1500 and the service - Allocate-users-to-groups is taking maximum time to execute requests. 
+
 Plots :
 ### a. AGGREGATE SERVICE RESPONSE TIMES
 
