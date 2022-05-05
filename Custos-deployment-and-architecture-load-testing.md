@@ -53,6 +53,8 @@ Top 5 services that consume a lot of memory that could possibly hamper the syste
 4) iam-admin-core-service  (Memory used - 412 Mi bytes)
 4) user-profile-core-service (Memory used - 395 Mi bytes)
 
+● Hosted Custos on: https://js-168-203.jetstream-cloud.org:30079
+
 ## 1. SPIKE TESTING PLAN
 ### What is Spike Testing : 
 Spike testing is a type of performance testing in which an application receives a sudden and extreme increase or decrease in load. The goal of spike testing is to determine the behavior of a software application when it receives extreme variations in traffic.
