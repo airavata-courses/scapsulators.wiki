@@ -77,7 +77,7 @@ Top 5 services that consume a lot of memory that could possibly hamper the syste
     "application_type":"web",
     "comment":"Custos super tenant for production"
 
-## 1. SPIKE TESTING PLAN
+## 1. SPIKE TESTING RESULTS
 ### What is Spike Testing : 
 Spike testing is a type of performance testing in which an application receives a sudden and extreme increase or decrease in load. The goal of spike testing is to determine the behavior of a software application when it receives extreme variations in traffic.
 
@@ -100,7 +100,7 @@ We observed that the custos system was able to handle maximum load of 1100 reque
 
 
 
-## 2. ENDURANCE TESTING PLAN:
+## 2. ENDURANCE TESTING RESULTS:
 ### What is Endurance Testing : 
 Endurance test (soak testing or longevity testing or capacity testing) is a type of non-functional testing which is done to check if the software system can sustain under a huge expected load continued over a long period of time.
 
