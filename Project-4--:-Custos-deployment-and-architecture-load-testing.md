@@ -56,6 +56,7 @@ Top 5 services that consume a lot of memory that could possibly hamper the syste
 4) user-profile-core-service (Memory used - 395 Mi bytes)
 
 ● Hosted Custos on: https://js-168-203.jetstream-cloud.org:30079
+● Custos UI hosted on https://js-156-203.jetstream-cloud.org/
 
 ● Details :                                                                                                                                                  
 "client_id": "custos-uipafoibwln4vv052ere-10000001",                                                                                                   
