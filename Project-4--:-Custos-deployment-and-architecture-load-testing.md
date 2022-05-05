@@ -65,7 +65,7 @@ Top 5 services that consume a lot of memory that could possibly hamper the syste
 "admin_username":"productionadmin",                                                                                                                           
 "admin_first_name":"Shubham",                                                                                                                                    
 "admin_last_name":"Mohapatra",                                                                                                                                                                                                                                                     
-"admin_email":"shmoha@iu.edu",
+"admin_email":"shmoha@iu.edu",                                                                                                                           
 "contacts":["shmoha@iu.edu","shubham.mohapatra1996@gmail.com"],                                                                                          
 "redirect_uris":["http://localhost:8080/callback*",                                                                                                       
 "https://js-168-203.jetstream-cloud.org/callback*"],                                                                                                      
