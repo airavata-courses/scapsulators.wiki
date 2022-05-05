@@ -111,3 +111,4 @@ We observed that the custos system was able to handle a load of 1500 requests/mi
 4) We have mentioned above the top 5 services that consume more memory and more CPU. We would suggest to make changes to these services so that they consume less memory and CPU thereby enhancing the performance of the system.
 5) Spike Testing and Endurance testing results revealed services that were causing higher response times (documented above). These services should be modified to perform better in terms of response times so that the overall performance and the response times of the system is enhanced.
 6) For testing purposes, we have used a single master node and 2 worked nodes to deploy the custos architecture. We can scale up the services and use bigger sized VM's to enhance the performance of Custos Architecture.  
+7) If custos is using any external dependencies or libraries, make sure that these external libraries are safe and secure to use.
