@@ -24,7 +24,7 @@ The hardware setup for the custos architecture is as follows :
 
 -> Platform - Jetstream 1                                                                                                                                  
 -> 3 Nodes each of m1.medium. Each VM has 6 cores and 16GB RAM and 60 GB SSD.                                                                              
--> Setup - 1 master and 2 workers
+-> Setup - 1 master and 2 workers                                                                                                                          
 -> Set of replicas - 1
 
 ● Tool to be used for Load Testing :  Jmeter
