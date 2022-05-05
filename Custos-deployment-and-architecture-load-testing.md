@@ -97,3 +97,13 @@ We observed that the custos system was able to handle a load of 1500 and the ser
 ### b. LATENCY OVER TIME
 
 <img width="800" alt="LoadTestResponseTimesCustos" src="https://user-images.githubusercontent.com/32123572/166749543-32842b55-c9bc-4f6e-8011-9299acf512e5.png">
+
+
+## Proposed Architecture changes based on our tests conducted :
+1)  Most microservices in custos architecture depend on a single microservice - custos config service which can act as a single point of failure. We can scale up the custos config services or divide the functionalities into multiple microservices so that custos config service does not act as a single point of failure.
+2) Keycloak and Vault services are internal services for custos architecture but are accessible publicly. Keycloak and Vault services configurations should be changed so that they cannot be accessed publicly and this will make custos architecture more secure.
+3) Custos has seperate services for user management and identity and access management. We can combine these two services if possible as too many microservices affects performance of the system negatively.
+4) There is no error logging for api's in Custos architcture. Logging functionality must be added to provide developers the ability to debug and retrace the actions.
+4) We have mentioned above the top 5 services that consume more memory and more CPU. We would suggest to make changes to these services so that they consume less memory and CPU thereby enhancing the performance of the system.
+5) Spike Testing and Endurance testing results revealed services that were causing higher response times (documented above). These services should be modified to perform better in terms of response times so that the overall performance and the response times of the system is enhanced.
+6) For testing purposes, we have used a single master node and 2 worked nodes to deploy the custos architecture. We have scale up the services and use bigger sized VM's to enhance the performance of Custos Architecture.  
