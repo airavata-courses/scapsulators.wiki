@@ -57,25 +57,25 @@ Top 5 services that consume a lot of memory that could possibly hamper the syste
 
 ● Hosted Custos on: https://js-168-203.jetstream-cloud.org:30079
 
-● Details : 
-"client_id": "custos-uipafoibwln4vv052ere-10000001",
-"client_secret": "Hh8PrnbtYHsMq2eekVFofVN6VC6kqDdWkt5hkZ1M"
-"client_name":"scapsulators",
-    "requester_email":"shmoha@iu.edu",
-    "admin_username":"productionadmin",
-    "admin_first_name":"Shubham",
-    "admin_last_name":"Mohapatra",
-    "admin_email":"shmoha@iu.edu",
-    "contacts":["shmoha@iu.edu","shubham.mohapatra1996@gmail.com"],
-    "redirect_uris":["http://localhost:8080/callback*",
-    "https://js-168-203.jetstream-cloud.org/callback*"],
-    "scope":"openid profile email org.cilogon.userinfo",
-    "domain":"js-168-203.jetstream-cloud.org",
-    "admin_password":"shubham123",
-    "client_uri":"https://js-168-203.jetstream-cloud.org/",
-    "logo_uri":"https://js-168-203.jetstream-cloud.org/",
-    "application_type":"web",
-    "comment":"Custos super tenant for production"
+● Details :                                                                                                                                                  
+"client_id": "custos-uipafoibwln4vv052ere-10000001",                                                                                                   
+"client_secret": "Hh8PrnbtYHsMq2eekVFofVN6VC6kqDdWkt5hkZ1M",                                                                                             
+"client_name":"scapsulators",                                                                                                                                 
+"requester_email":"shmoha@iu.edu",                                                                                                                         
+"admin_username":"productionadmin",                                                                                                                           
+"admin_first_name":"Shubham",                                                                                                                                    
+"admin_last_name":"Mohapatra",                                                                                                                                                                                                                                                     
+"admin_email":"shmoha@iu.edu",
+"contacts":["shmoha@iu.edu","shubham.mohapatra1996@gmail.com"],                                                                                          
+"redirect_uris":["http://localhost:8080/callback*",                                                                                                       
+"https://js-168-203.jetstream-cloud.org/callback*"],                                                                                                      
+"scope":"openid profile email org.cilogon.userinfo",                                                                                                        
+"domain":"js-168-203.jetstream-cloud.org",                                                                                                                 
+"admin_password":"shubham123",                                                                                                                            
+"client_uri":"https://js-168-203.jetstream-cloud.org/",                                                                                                   
+"logo_uri":"https://js-168-203.jetstream-cloud.org/",                                                                                                       
+"application_type":"web",                                                                                                                                
+"comment":"Custos super tenant for production"
 
 ## 1. SPIKE TESTING RESULTS
 ### What is Spike Testing : 
