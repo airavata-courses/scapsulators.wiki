@@ -29,7 +29,7 @@ The hardware setup for the custos architecture is as follows :
 
 ● Tool to be used for Load Testing :  Jmeter
 
-● Tests to be performed :  Spike Testing and Load testing
+● Tests to be performed :  Spike Testing and Endurance testing
 
 ● Container Orchestration System to be used: Kubernates
 
